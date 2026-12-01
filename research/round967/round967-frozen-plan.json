@@ -1,0 +1,838 @@
+{
+  "arms": [
+    "direct-worklist",
+    "egdr-split-marker"
+  ],
+  "calls_per_arm_per_seed": 12,
+  "cases": {
+    "occlusion-96721": {
+      "distractor_marker": "red hexagon",
+      "edges": [
+        [
+          "S3",
+          "S4"
+        ],
+        [
+          "S4",
+          "S6"
+        ]
+      ],
+      "group": "occlusion",
+      "host": "a charcoal compact audio mixer on a wooden workbench",
+      "independent": "A static shot of folded cloth on an empty wooden workbench.",
+      "initial": "matte black",
+      "part": "{{target.color}} master level knob",
+      "reference_motion": {
+        "S4": "Hold on the same compact audio mixer and preserve the master level knob.",
+        "S6": "Hold on the same compact audio mixer and preserve the master level knob."
+      },
+      "seed": 96721,
+      "target_marker": "yellow circle"
+    },
+    "occlusion-96722": {
+      "distractor_marker": "red hexagon",
+      "edges": [
+        [
+          "S3",
+          "S4"
+        ],
+        [
+          "S3",
+          "S6"
+        ]
+      ],
+      "group": "occlusion",
+      "host": "a charcoal compact audio mixer on a wooden workbench",
+      "independent": "A static shot of folded cloth on an empty wooden workbench.",
+      "initial": "matte black",
+      "part": "{{target.color}} master level knob",
+      "reference_motion": {
+        "S4": "Hold on the same compact audio mixer and preserve the master level knob.",
+        "S6": "Hold on the same compact audio mixer and preserve the master level knob."
+      },
+      "seed": 96722,
+      "target_marker": "yellow circle"
+    },
+    "same-decal-96701": {
+      "distractor_marker": "blue triangle",
+      "edges": [
+        [
+          "S3",
+          "S4"
+        ],
+        [
+          "S4",
+          "S6"
+        ]
+      ],
+      "group": "same-decal",
+      "host": "a charcoal benchtop power supply on a wooden workbench",
+      "independent": "A static shot of folded cloth on an empty wooden workbench.",
+      "initial": "matte black",
+      "part": "{{target.color}} output voltage dial",
+      "reference_motion": {
+        "S4": "Hold on the same benchtop power supply and preserve the output voltage dial.",
+        "S6": "Hold on the same benchtop power supply and preserve the output voltage dial."
+      },
+      "seed": 96701,
+      "target_marker": "blue triangle"
+    },
+    "same-decal-96702": {
+      "distractor_marker": "blue triangle",
+      "edges": [
+        [
+          "S3",
+          "S4"
+        ],
+        [
+          "S3",
+          "S6"
+        ]
+      ],
+      "group": "same-decal",
+      "host": "a charcoal benchtop power supply on a wooden workbench",
+      "independent": "A static shot of folded cloth on an empty wooden workbench.",
+      "initial": "matte black",
+      "part": "{{target.color}} output voltage dial",
+      "reference_motion": {
+        "S4": "Hold on the same benchtop power supply and preserve the output voltage dial.",
+        "S6": "Hold on the same benchtop power supply and preserve the output voltage dial."
+      },
+      "seed": 96702,
+      "target_marker": "blue triangle"
+    },
+    "viewpoint-96711": {
+      "distractor_marker": "red hexagon",
+      "edges": [
+        [
+          "S3",
+          "S4"
+        ],
+        [
+          "S4",
+          "S6"
+        ]
+      ],
+      "group": "viewpoint",
+      "host": "a charcoal desktop headphone amplifier on a wooden workbench",
+      "independent": "A static shot of folded cloth on an empty wooden workbench.",
+      "initial": "matte black",
+      "part": "{{target.color}} gain knob",
+      "reference_motion": {
+        "S4": "Hold on the same desktop headphone amplifier and preserve the gain knob.",
+        "S6": "Hold on the same desktop headphone amplifier and preserve the gain knob."
+      },
+      "seed": 96711,
+      "target_marker": "white diamond"
+    },
+    "viewpoint-96712": {
+      "distractor_marker": "red hexagon",
+      "edges": [
+        [
+          "S3",
+          "S4"
+        ],
+        [
+          "S3",
+          "S6"
+        ]
+      ],
+      "group": "viewpoint",
+      "host": "a charcoal desktop headphone amplifier on a wooden workbench",
+      "independent": "A static shot of folded cloth on an empty wooden workbench.",
+      "initial": "matte black",
+      "part": "{{target.color}} gain knob",
+      "reference_motion": {
+        "S4": "Hold on the same desktop headphone amplifier and preserve the gain knob.",
+        "S6": "Hold on the same desktop headphone amplifier and preserve the gain knob."
+      },
+      "seed": 96712,
+      "target_marker": "white diamond"
+    }
+  },
+  "manifests": {
+    "occlusion-96721": {
+      "assets": [
+        {
+          "id": "S1",
+          "kind": "video",
+          "scene": "S1",
+          "spec": {
+            "config": {
+              "seed": 96721
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal compact audio mixer on a wooden workbench with a {{target.color}} master level knob. The device has one solid yellow circle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S2",
+          "kind": "video",
+          "scene": "S2",
+          "spec": {
+            "config": {
+              "seed": 96722
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Slow camera slide: a foreground cable partly hides the decal at first and then clears it. Keep the part visible. Show a charcoal compact audio mixer on a wooden workbench with a {{target.color}} master level knob. The device has one solid red hexagon decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S3",
+          "kind": "video",
+          "scene": "S3",
+          "spec": {
+            "config": {
+              "seed": 96723
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Slow camera slide: a foreground cable partly hides the decal at first and then clears it. Keep the part visible. Show a charcoal compact audio mixer on a wooden workbench with a {{target.color}} master level knob. The device has one solid yellow circle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S4",
+          "kind": "video",
+          "scene": "S4",
+          "spec": {
+            "config": {
+              "seed": 96724
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same compact audio mixer and preserve the master level knob.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S5",
+          "kind": "video",
+          "scene": "S5",
+          "spec": {
+            "config": {
+              "seed": 96725
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "A static shot of folded cloth on an empty wooden workbench.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S6",
+          "kind": "video",
+          "scene": "S6",
+          "spec": {
+            "config": {
+              "seed": 96726
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same compact audio mixer and preserve the master level knob.",
+            "values": {}
+          }
+        }
+      ],
+      "edges": [
+        {
+          "child": "S4",
+          "kind": "reference",
+          "parent": "S3"
+        },
+        {
+          "child": "S6",
+          "kind": "reference",
+          "parent": "S4"
+        }
+      ]
+    },
+    "occlusion-96722": {
+      "assets": [
+        {
+          "id": "S1",
+          "kind": "video",
+          "scene": "S1",
+          "spec": {
+            "config": {
+              "seed": 96722
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal compact audio mixer on a wooden workbench with a {{target.color}} master level knob. The device has one solid yellow circle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S2",
+          "kind": "video",
+          "scene": "S2",
+          "spec": {
+            "config": {
+              "seed": 96723
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Slow camera slide: a foreground cable partly hides the decal at first and then clears it. Keep the part visible. Show a charcoal compact audio mixer on a wooden workbench with a {{target.color}} master level knob. The device has one solid red hexagon decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S3",
+          "kind": "video",
+          "scene": "S3",
+          "spec": {
+            "config": {
+              "seed": 96724
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Slow camera slide: a foreground cable partly hides the decal at first and then clears it. Keep the part visible. Show a charcoal compact audio mixer on a wooden workbench with a {{target.color}} master level knob. The device has one solid yellow circle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S4",
+          "kind": "video",
+          "scene": "S4",
+          "spec": {
+            "config": {
+              "seed": 96725
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same compact audio mixer and preserve the master level knob.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S5",
+          "kind": "video",
+          "scene": "S5",
+          "spec": {
+            "config": {
+              "seed": 96726
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "A static shot of folded cloth on an empty wooden workbench.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S6",
+          "kind": "video",
+          "scene": "S6",
+          "spec": {
+            "config": {
+              "seed": 96727
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same compact audio mixer and preserve the master level knob.",
+            "values": {}
+          }
+        }
+      ],
+      "edges": [
+        {
+          "child": "S4",
+          "kind": "reference",
+          "parent": "S3"
+        },
+        {
+          "child": "S6",
+          "kind": "reference",
+          "parent": "S3"
+        }
+      ]
+    },
+    "same-decal-96701": {
+      "assets": [
+        {
+          "id": "S1",
+          "kind": "video",
+          "scene": "S1",
+          "spec": {
+            "config": {
+              "seed": 96701
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal benchtop power supply on a wooden workbench with a {{target.color}} output voltage dial. The device has one solid blue triangle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S2",
+          "kind": "video",
+          "scene": "S2",
+          "spec": {
+            "config": {
+              "seed": 96702
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal benchtop power supply on a wooden workbench with a {{target.color}} output voltage dial. The device with the {{target.color}} output voltage dial has no decal. Beside it sits a physically separate small black speaker, with the only blue triangle decal. Keep both bodies separated by a visible gap and the decal and control in view.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S3",
+          "kind": "video",
+          "scene": "S3",
+          "spec": {
+            "config": {
+              "seed": 96703
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal benchtop power supply on a wooden workbench with a {{target.color}} output voltage dial. The device has one solid blue triangle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S4",
+          "kind": "video",
+          "scene": "S4",
+          "spec": {
+            "config": {
+              "seed": 96704
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same benchtop power supply and preserve the output voltage dial.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S5",
+          "kind": "video",
+          "scene": "S5",
+          "spec": {
+            "config": {
+              "seed": 96705
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "A static shot of folded cloth on an empty wooden workbench.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S6",
+          "kind": "video",
+          "scene": "S6",
+          "spec": {
+            "config": {
+              "seed": 96706
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same benchtop power supply and preserve the output voltage dial.",
+            "values": {}
+          }
+        }
+      ],
+      "edges": [
+        {
+          "child": "S4",
+          "kind": "reference",
+          "parent": "S3"
+        },
+        {
+          "child": "S6",
+          "kind": "reference",
+          "parent": "S4"
+        }
+      ]
+    },
+    "same-decal-96702": {
+      "assets": [
+        {
+          "id": "S1",
+          "kind": "video",
+          "scene": "S1",
+          "spec": {
+            "config": {
+              "seed": 96702
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal benchtop power supply on a wooden workbench with a {{target.color}} output voltage dial. The device has one solid blue triangle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S2",
+          "kind": "video",
+          "scene": "S2",
+          "spec": {
+            "config": {
+              "seed": 96703
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal benchtop power supply on a wooden workbench with a {{target.color}} output voltage dial. The device with the {{target.color}} output voltage dial has no decal. Beside it sits a physically separate small black speaker, with the only blue triangle decal. Keep both bodies separated by a visible gap and the decal and control in view.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S3",
+          "kind": "video",
+          "scene": "S3",
+          "spec": {
+            "config": {
+              "seed": 96704
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal benchtop power supply on a wooden workbench with a {{target.color}} output voltage dial. The device has one solid blue triangle decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S4",
+          "kind": "video",
+          "scene": "S4",
+          "spec": {
+            "config": {
+              "seed": 96705
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same benchtop power supply and preserve the output voltage dial.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S5",
+          "kind": "video",
+          "scene": "S5",
+          "spec": {
+            "config": {
+              "seed": 96706
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "A static shot of folded cloth on an empty wooden workbench.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S6",
+          "kind": "video",
+          "scene": "S6",
+          "spec": {
+            "config": {
+              "seed": 96707
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same benchtop power supply and preserve the output voltage dial.",
+            "values": {}
+          }
+        }
+      ],
+      "edges": [
+        {
+          "child": "S4",
+          "kind": "reference",
+          "parent": "S3"
+        },
+        {
+          "child": "S6",
+          "kind": "reference",
+          "parent": "S3"
+        }
+      ]
+    },
+    "viewpoint-96711": {
+      "assets": [
+        {
+          "id": "S1",
+          "kind": "video",
+          "scene": "S1",
+          "spec": {
+            "config": {
+              "seed": 96711
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal desktop headphone amplifier on a wooden workbench with a {{target.color}} gain knob. The device has one solid white diamond decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S2",
+          "kind": "video",
+          "scene": "S2",
+          "spec": {
+            "config": {
+              "seed": 96712
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal desktop headphone amplifier on a wooden workbench with a {{target.color}} gain knob. The device has one solid red hexagon decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S3",
+          "kind": "video",
+          "scene": "S3",
+          "spec": {
+            "config": {
+              "seed": 96713
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Strong side three-quarter view, with both the part and the decal readable. Show a charcoal desktop headphone amplifier on a wooden workbench with a {{target.color}} gain knob. The device has one solid white diamond decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S4",
+          "kind": "video",
+          "scene": "S4",
+          "spec": {
+            "config": {
+              "seed": 96714
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same desktop headphone amplifier and preserve the gain knob.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S5",
+          "kind": "video",
+          "scene": "S5",
+          "spec": {
+            "config": {
+              "seed": 96715
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "A static shot of folded cloth on an empty wooden workbench.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S6",
+          "kind": "video",
+          "scene": "S6",
+          "spec": {
+            "config": {
+              "seed": 96716
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same desktop headphone amplifier and preserve the gain knob.",
+            "values": {}
+          }
+        }
+      ],
+      "edges": [
+        {
+          "child": "S4",
+          "kind": "reference",
+          "parent": "S3"
+        },
+        {
+          "child": "S6",
+          "kind": "reference",
+          "parent": "S4"
+        }
+      ]
+    },
+    "viewpoint-96712": {
+      "assets": [
+        {
+          "id": "S1",
+          "kind": "video",
+          "scene": "S1",
+          "spec": {
+            "config": {
+              "seed": 96712
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal desktop headphone amplifier on a wooden workbench with a {{target.color}} gain knob. The device has one solid white diamond decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S2",
+          "kind": "video",
+          "scene": "S2",
+          "spec": {
+            "config": {
+              "seed": 96713
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Locked frontal product shot. Show a charcoal desktop headphone amplifier on a wooden workbench with a {{target.color}} gain knob. The device has one solid red hexagon decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S3",
+          "kind": "video",
+          "scene": "S3",
+          "spec": {
+            "config": {
+              "seed": 96714
+            },
+            "cost": 1,
+            "reads": [
+              "target.color"
+            ],
+            "template": "Strong side three-quarter view, with both the part and the decal readable. Show a charcoal desktop headphone amplifier on a wooden workbench with a {{target.color}} gain knob. The device has one solid white diamond decal directly beside its control.",
+            "values": {
+              "target.color": "matte black"
+            }
+          }
+        },
+        {
+          "id": "S4",
+          "kind": "video",
+          "scene": "S4",
+          "spec": {
+            "config": {
+              "seed": 96715
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same desktop headphone amplifier and preserve the gain knob.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S5",
+          "kind": "video",
+          "scene": "S5",
+          "spec": {
+            "config": {
+              "seed": 96716
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "A static shot of folded cloth on an empty wooden workbench.",
+            "values": {}
+          }
+        },
+        {
+          "id": "S6",
+          "kind": "video",
+          "scene": "S6",
+          "spec": {
+            "config": {
+              "seed": 96717
+            },
+            "cost": 1,
+            "reads": [],
+            "template": "Start from the supplied input frame. Hold on the same desktop headphone amplifier and preserve the gain knob.",
+            "values": {}
+          }
+        }
+      ],
+      "edges": [
+        {
+          "child": "S4",
+          "kind": "reference",
+          "parent": "S3"
+        },
+        {
+          "child": "S6",
+          "kind": "reference",
+          "parent": "S3"
+        }
+      ]
+    }
+  },
+  "panels": [
+    1,
+    2,
+    4
+  ],
+  "prior_online_seeds_excluded": [
+    "amplifier-chain-92511",
+    "camera-fanout-92522",
+    "radio-fanout-92542"
+  ],
+  "screening": "Review only source sheets, before any VLM results. Keep every prespecified seed; generation failures and screen exclusions remain in the report. Include only when all three designated shots separately meet their prompt-defined identity and placement in at least two of panels 1,2,4 and the designated challenge is visibly present (separate decal host in same-decal S2, side view in viewpoint S3, some partial obstruction in at least one occlusion candidate panel). Mark a single center per panel in its local 768x432 coordinates; for a hidden sticker mark its expected position on the body. Use x:y|x:y|x:y with panel order 1,2,4. On exclusion give a visual reason."
+}

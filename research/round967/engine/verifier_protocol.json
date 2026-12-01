@@ -1,0 +1,149 @@
+{
+  "model": "qwen2.5vl:7b-ctx8k",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 384
+  },
+  "direct_schema": {
+    "type": "object",
+    "required": [
+      "panels"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "panels": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+          "type": "object",
+          "required": [
+            "panel",
+            "verdict"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "panel": {
+              "enum": [
+                1,
+                2
+              ]
+            },
+            "verdict": {
+              "enum": [
+                "target",
+                "excluded",
+                "absent_host",
+                "unknown"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "structured_schema": {
+    "type": "object",
+    "properties": {
+      "panels": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+          "type": "object",
+          "properties": {
+            "panel": {
+              "enum": [
+                1,
+                2
+              ]
+            },
+            "host_visible": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ]
+            },
+            "part_visible": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ]
+            },
+            "same_instance": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ]
+            },
+            "complete": {
+              "type": "boolean"
+            },
+            "shape": {
+              "enum": [
+                "circle",
+                "triangle",
+                "diamond",
+                "star",
+                "hexagon",
+                "rectangle",
+                "stripe",
+                "other",
+                "unknown"
+              ]
+            },
+            "color": {
+              "enum": [
+                "white",
+                "black",
+                "red",
+                "orange",
+                "yellow",
+                "blue",
+                "green",
+                "purple",
+                "silver",
+                "other",
+                "unknown"
+              ]
+            },
+            "location": {
+              "enum": [
+                "body",
+                "base",
+                "handle",
+                "lid",
+                "shade",
+                "other",
+                "unknown"
+              ]
+            }
+          },
+          "required": [
+            "panel",
+            "host_visible",
+            "part_visible",
+            "same_instance",
+            "complete",
+            "shape",
+            "color",
+            "location"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "panels"
+    ],
+    "additionalProperties": false
+  },
+  "version": {
+    "version": "0.40.14"
+  },
+  "model_digest": "9304a775f2a97356548183530c45c96ee2a11b8e6bb7c1a9e46b791472a1af8d"
+}

@@ -1,0 +1,106 @@
+{
+  "teapot-chain": {
+    "seeds": [
+      92321,
+      92322
+    ],
+    "host": "a cream ceramic teapot on a low studio tabletop",
+    "part": "small {{target.color}} lid knob",
+    "initial": "matte black",
+    "target_marker": "orange star",
+    "distractor_marker": "orange diamond",
+    "edges": [
+      [
+        "S3",
+        "S4"
+      ],
+      [
+        "S4",
+        "S6"
+      ]
+    ],
+    "reference_motion": {
+      "S4": "Slowly zoom in toward the lid knob while maintaining the same pot, orange star, and knob color.",
+      "S6": "Continue the close-up with a gentle rightward slide. Preserve the same pot, orange star, and knob color."
+    },
+    "independent": "A closed green book beside a ruler on an empty tabletop. No teapot."
+  },
+  "toolbox-fanout": {
+    "seeds": [
+      92331,
+      92332
+    ],
+    "host": "a light gray metal toolbox on a low studio tabletop",
+    "part": "large {{target.color}} front latch",
+    "initial": "matte black",
+    "target_marker": "yellow circle",
+    "distractor_marker": "yellow triangle",
+    "edges": [
+      [
+        "S3",
+        "S4"
+      ],
+      [
+        "S3",
+        "S6"
+      ]
+    ],
+    "reference_motion": {
+      "S4": "Slowly move closer to the latch while maintaining the same toolbox, yellow circle, and latch color.",
+      "S6": "Hold a frontal view with a slight leftward slide. Preserve the same toolbox, yellow circle, and latch color."
+    },
+    "independent": "A white mug beside a paper pencil on an empty tabletop. No toolbox."
+  },
+  "lantern-chain": {
+    "seeds": [
+      92341,
+      92342
+    ],
+    "host": "a cream camping lantern with a broad metal base on a wooden bench",
+    "part": "large {{target.color}} carry handle",
+    "initial": "matte black",
+    "target_marker": "orange stripe",
+    "distractor_marker": "purple stripe",
+    "edges": [
+      [
+        "S3",
+        "S4"
+      ],
+      [
+        "S4",
+        "S6"
+      ]
+    ],
+    "reference_motion": {
+      "S4": "Slowly push in toward the handle. Preserve the same lantern, stripe, and handle color.",
+      "S6": "Hold on the handle from slightly farther right. Preserve the lantern, stripe, and handle color."
+    },
+    "independent": "A folded paper map on a wooden bench. No lantern."
+  },
+  "fan-fanout": {
+    "seeds": [
+      92351,
+      92352
+    ],
+    "host": "a cream tabletop fan with a round grille and a broad base",
+    "part": "large {{target.color}} speed dial",
+    "initial": "matte black",
+    "target_marker": "yellow hexagon",
+    "distractor_marker": "yellow triangle",
+    "edges": [
+      [
+        "S3",
+        "S4"
+      ],
+      [
+        "S3",
+        "S6"
+      ]
+    ],
+    "reference_motion": {
+      "S4": "Slowly push in toward the dial. Preserve the fan, sticker, and dial color.",
+      "S6": "Hold on the dial from slightly farther left. Preserve the fan, sticker, and dial color."
+    },
+    "independent": "A closed blue notebook on an empty desk. No fan."
+  }
+}
