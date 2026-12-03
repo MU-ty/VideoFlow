@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "inventory_sha256": "replace with sha256sum of the frozen inventory",
+  "direct": {
+    "demo-001-knob": ["S3"]
+  }
+}

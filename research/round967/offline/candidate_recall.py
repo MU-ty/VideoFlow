@@ -35,26 +35,35 @@ def load(path):
     return projects
 
 
-def features(path, model, processor, device):
-    from io import BytesIO
-    from PIL import Image
-    import torch
-    from torch.nn.functional import normalize
-
-    duration = float(subprocess.check_output([
+def clip_duration(path):
+    return float(subprocess.check_output([
         "ffprobe", "-v", "error", "-show_entries", "format=duration",
         "-of", "default=nw=1:nk=1", str(path),
     ], text=True))
+
+
+def sample_frames(path, start, end):
+    from io import BytesIO
+    from PIL import Image
+
     images = []
     for fraction in (.10, .35, .60, .85):
         png = subprocess.check_output([
-            "ffmpeg", "-v", "error", "-ss", str(duration * fraction), "-i", str(path),
+            "ffmpeg", "-v", "error", "-ss", str(start + (end - start) * fraction), "-i", str(path),
             "-map", "0:v:0", "-frames:v", "1", "-f", "image2pipe", "-vcodec", "png",
             "-threads", "1", "pipe:1",
         ])
         with Image.open(BytesIO(png)) as image:
             images.append(image.convert("RGB"))
-    batch = processor(images=images, return_tensors="pt").to(device)
+    return images
+
+
+def features(path, model, processor, device, *, span=None):
+    import torch
+    from torch.nn.functional import normalize
+
+    start, end = span if span is not None else (0.0, clip_duration(path))
+    batch = processor(images=sample_frames(path, start, end), return_tensors="pt").to(device)
     with torch.inference_mode():
         embeddings = model(**batch).last_hidden_state[:, 0, :].float()
         vector = normalize(normalize(embeddings, dim=-1).mean(dim=0), dim=0).cpu()

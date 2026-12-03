@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "videos": [
+    {
+      "video_id": "demo-001",
+      "source_id": "original-work-001",
+      "source_group": "independent-footage",
+      "source_url": "replace with the original source URL or a private production identifier",
+      "rights": "replace with the usage terms or permission record",
+      "split": "eval",
+      "file": "media/demo-001.mp4",
+      "shots": [
+        {"id": "S1", "start_s": 0.0, "end_s": 2.0},
+        {"id": "S2", "start_s": 2.0, "end_s": 4.0},
+        {"id": "S3", "start_s": 4.0, "end_s": 6.0},
+        {"id": "S4", "start_s": 6.0, "end_s": 8.0}
+      ],
+      "edits": [
+        {"edit_id": "demo-001-knob", "anchor": "S1", "key": "knob.color"}
+      ]
+    }
+  ]
+}
